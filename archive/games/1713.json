@@ -1,0 +1,233 @@
+{
+  "gameId": "1713",
+  "date": "2026-11-15",
+  "divId": 336,
+  "seasonName": "Summer 2026",
+  "mode": "playoff",
+  "home": {
+    "teamId": "2073",
+    "name": "Hurricanes"
+  },
+  "away": {
+    "teamId": "2072",
+    "name": "Gold Goats"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 1,
+      "p2": 4,
+      "p3": 4,
+      "ot": 0,
+      "final": 9
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:02:43",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#12 - Dave  OMalley",
+      "assist1": "#34 - Marty  Gryski",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:09:29",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "scorer": "#12 - Adam  Olsen",
+      "assist1": "#93 - Jeff  Nauer",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:03:31",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#12 - Dave  OMalley",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:04:30",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#80 - Michael  Herman",
+      "assist1": "#11 - Sean  Burke",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:08:44",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#14 - John  Kohler",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:11:50",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#12 - Dave  OMalley",
+      "assist1": "#94 - Dave  Sinniger",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:12:22",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "scorer": "#12 - Adam  Olsen",
+      "assist1": "#41 - David  Armstrong",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:03:01",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#80 - Michael  Herman",
+      "assist1": "#11 - Sean  Burke",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:15",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#80 - Michael  Herman",
+      "assist1": "#14 - John  Kohler",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:08:00",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "scorer": "#25 - Greg  Reece",
+      "assist1": "#1 - Chris  Beach",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:09:39",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#11 - Sean  Burke",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:12:10",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "scorer": "#34 - Marty  Gryski",
+      "assist1": null,
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:02:03",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "player": "#38 - Howard  Uman",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:45",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "player": "#1 - Chris  Beach",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:45",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "player": "#1 - Chris  Beach",
+      "pim": 5,
+      "offense": "unsport",
+      "isMajor": true,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:45",
+      "team": {
+        "teamId": "2073",
+        "name": "Hurricanes"
+      },
+      "player": "#1 - Chris  Beach",
+      "pim": 10,
+      "offense": "game misconduct",
+      "isMajor": true,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:11:01",
+      "team": {
+        "teamId": "2072",
+        "name": "Gold Goats"
+      },
+      "player": "#80 - Michael  Herman",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:07:06.722Z"
+}

@@ -1,0 +1,141 @@
+{
+  "gameId": "19691",
+  "date": "2026-11-22",
+  "divId": 340,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2098",
+    "name": "Red Dragons"
+  },
+  "away": {
+    "teamId": "2101",
+    "name": "Rink Rats"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:04:28",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#67 - Robert  Wandell",
+      "assist1": "#7 - Connor  Anderson",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:08:12",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#6 - Kristin  Uhlemeyer",
+      "assist1": "#57 - Dylan  Thomas",
+      "assist2": "#67 - Robert  Wandell"
+    },
+    {
+      "period": "1",
+      "time": "00:12:27",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#13 - John  Bereza",
+      "assist1": "#23 - Dan  Bardo",
+      "assist2": "#9 - Chris  ORear"
+    },
+    {
+      "period": "2",
+      "time": "00:11:04",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#70 - Seth  Kumpf",
+      "assist1": "#36 - Steve  Morra",
+      "assist2": "#13 - John  Bereza"
+    },
+    {
+      "period": "3",
+      "time": "00:04:59",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#900 - Pat  Kennedy",
+      "assist1": "#57 - Dylan  Thomas",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:12:11",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#13 - John  Bereza",
+      "assist1": null,
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:09:00",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "player": "#9 - Chris  ORear",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:05:18",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#7 - Connor  Anderson",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:11:27",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#57 - Dylan  Thomas",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:00:47.381Z"
+}

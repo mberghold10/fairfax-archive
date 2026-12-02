@@ -1,0 +1,152 @@
+{
+  "gameId": "19739",
+  "date": "2026-11-30",
+  "divId": 341,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2109",
+    "name": "Wolves"
+  },
+  "away": {
+    "teamId": "2110",
+    "name": "Busch League"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 1
+    },
+    "away": {
+      "p1": 2,
+      "p2": 3,
+      "p3": 1,
+      "ot": 0,
+      "final": 6
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:03:38",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "scorer": "#21 - Tim  Bedell",
+      "assist1": "#11 - Joseph  Janiak",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:05:46",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#34 - William  Happ",
+      "assist1": "#77 - Trevor  Boynton",
+      "assist2": "#1 - Thomas  Newberg"
+    },
+    {
+      "period": "1",
+      "time": "00:09:33",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#88 - Afshawn  Towfighi",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:04:28",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#81 - David  Culverhouse",
+      "assist1": "#36 - Andrew  Arendt",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:11:23",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#77 - Trevor  Boynton",
+      "assist1": "#1 - Thomas  Newberg",
+      "assist2": "#81 - David  Culverhouse"
+    },
+    {
+      "period": "2",
+      "time": "00:14:08",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#85 - Eric  Wu",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:14:49",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#83 - Mike  Milazzo",
+      "assist1": "#17 - Marc  Patience",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:00:50",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "player": "#43 - Dan  Miller",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:00:45",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "player": "#58 - Bill  Deitz",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:13:27",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "player": "#17 - Marc  Patience",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:00:58.802Z"
+}

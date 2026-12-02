@@ -1,0 +1,174 @@
+{
+  "gameId": "1691",
+  "date": "2026-11-16",
+  "divId": 332,
+  "seasonName": "Summer 2026",
+  "mode": "playoff",
+  "home": {
+    "teamId": "2044",
+    "name": "Defenders"
+  },
+  "away": {
+    "teamId": "2049",
+    "name": "Busch League"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 5,
+      "ot": 0,
+      "final": 6
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:01:57",
+      "team": {
+        "teamId": "2049",
+        "name": "Busch League"
+      },
+      "scorer": "#77 - Trevor  Boynton",
+      "assist1": "#5 - Stan  Doerrer",
+      "assist2": "#88 - Afshawn  Towfighi"
+    },
+    {
+      "period": "1",
+      "time": "00:04:34",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#37 - Sean  Piccirilli",
+      "assist1": "#45 - Jon  Drake",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:14:16",
+      "team": {
+        "teamId": "2049",
+        "name": "Busch League"
+      },
+      "scorer": "#1 - Thomas  Newberg",
+      "assist1": "#17 - Marc  Patience",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:00:01",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#52 - Bobby  Bourgeois",
+      "assist1": "#48 - Michael  Wilson",
+      "assist2": "#19 - Matt  Kerr"
+    },
+    {
+      "period": "3",
+      "time": "00:00:16",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#19 - Matt  Kerr",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:01:34",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#55 - Scott  Dullea",
+      "assist1": "#37 - Sean  Piccirilli",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:03:33",
+      "team": {
+        "teamId": "2049",
+        "name": "Busch League"
+      },
+      "scorer": "#83 - Michael  Milazzo",
+      "assist1": "#85 - Eric  Wu",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:10:38",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#37 - Sean  Piccirilli",
+      "assist1": "#50 - Geoff  Clair",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:12:56",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "scorer": "#45 - Jon  Drake",
+      "assist1": null,
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:13:04",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "player": "#100 - Goalie  Substitute",
+      "pim": 2,
+      "offense": "too many",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:04:01",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "player": "#45 - Jon  Drake",
+      "pim": 2,
+      "offense": "check",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:09:02",
+      "team": {
+        "teamId": "2044",
+        "name": "Defenders"
+      },
+      "player": "#48 - Michael  Wilson",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:04:30.164Z"
+}

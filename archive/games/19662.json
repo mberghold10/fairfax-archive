@@ -1,0 +1,128 @@
+{
+  "gameId": "19662",
+  "date": "2026-11-28",
+  "divId": 339,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2093",
+    "name": "Mad Dogs"
+  },
+  "away": {
+    "teamId": "2094",
+    "name": "Pharaohs"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 1,
+      "p3": 2,
+      "ot": 0,
+      "final": 5
+    },
+    "away": {
+      "p1": 0,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 1
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:05:05",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "scorer": "#63 - Forrest  Hitchcock",
+      "assist1": "#36 - Brian  Lusby",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:06:50",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "scorer": "#36 - Brian  Lusby",
+      "assist1": "#29 - Frank  Tomaino",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:00:32",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "scorer": "#44 - Carlos  Gautier",
+      "assist1": "#29 - Frank  Tomaino",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:14:51",
+      "team": {
+        "teamId": "2094",
+        "name": "Pharaohs"
+      },
+      "scorer": "#84 - Devon  Thomas",
+      "assist1": "#11 - Dan  Owens",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:02:16",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "scorer": "#69 - Mark  Gillam",
+      "assist1": "#13 - Ryan  Falco",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:44",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "scorer": "#34 - Josh  Davis",
+      "assist1": "#29 - Frank  Tomaino",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:05:44",
+      "team": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "player": "#82 - Charlie  Scholl",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:23",
+      "team": {
+        "teamId": "2094",
+        "name": "Pharaohs"
+      },
+      "player": "#14 - Andrew  Prantner",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:00:34.471Z"
+}

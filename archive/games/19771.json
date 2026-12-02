@@ -1,0 +1,224 @@
+{
+  "gameId": "19771",
+  "date": "2026-11-22",
+  "divId": 342,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2112",
+    "name": "Megalosaurus"
+  },
+  "away": {
+    "teamId": "2116",
+    "name": "Lightning"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 1,
+      "p3": 1,
+      "ot": 0,
+      "final": 4
+    },
+    "away": {
+      "p1": 2,
+      "p2": 2,
+      "p3": 2,
+      "ot": 0,
+      "final": 6
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:01:59",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "scorer": "#16 - Bailey  Robertory",
+      "assist1": "#8 - Brian  Wicek",
+      "assist2": "#4 - Rob  Ryan"
+    },
+    {
+      "period": "1",
+      "time": "00:03:32",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#3 - Jordan  Ziegler",
+      "assist1": "#76 - Drew  Conley",
+      "assist2": "#93 - Chris  Conley"
+    },
+    {
+      "period": "1",
+      "time": "00:05:27",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "scorer": "#4 - Rob  Ryan",
+      "assist1": "#16 - Bailey  Robertory",
+      "assist2": "#33 - Scott  Coco"
+    },
+    {
+      "period": "1",
+      "time": "00:12:27",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#10 - Bud  Darin",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:05:14",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "scorer": "#8 - Brian  Wicek",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:06:24",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#3 - Jordan  Ziegler",
+      "assist1": "#76 - Drew  Conley",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:07:53",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#35 - Colin  Ford",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:07:15",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#76 - Drew  Conley",
+      "assist1": "#21 - Brendan  Williams",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:07:35",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "scorer": "#4 - Rob  Ryan",
+      "assist1": "#16 - Bailey  Robertory",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:14:28",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#17 - Sean  Burke",
+      "assist1": "#61 - Nick  Johnston",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:09:50",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "player": "#1 - James  Love",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "1",
+      "time": "00:09:50",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#40 - Brandon  Sweezea",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:07:53",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "player": "#88 - Jason  Searight",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:11:16",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#35 - Colin  Ford",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:11:36",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "player": "#14 - George  Stocker",
+      "pim": 2,
+      "offense": "check",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:14:21",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#10 - Bud  Darin",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:01:09.152Z"
+}

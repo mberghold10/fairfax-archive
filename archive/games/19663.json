@@ -1,0 +1,143 @@
+{
+  "gameId": "19663",
+  "date": "2026-11-28",
+  "divId": 339,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2089",
+    "name": "Dragons"
+  },
+  "away": {
+    "teamId": "2090",
+    "name": "Chiefs"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 1
+    },
+    "away": {
+      "p1": 0,
+      "p2": 3,
+      "p3": 1,
+      "ot": 0,
+      "final": 4
+    }
+  },
+  "goals": [
+    {
+      "period": "2",
+      "time": "00:01:53",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "scorer": "#3 - Bobby  Woods-Corwin",
+      "assist1": "#17 - Maxim  Rinaldi",
+      "assist2": "#16 - Ralph  Rinaldi"
+    },
+    {
+      "period": "2",
+      "time": "00:06:45",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "scorer": "#16 - Ralph  Rinaldi",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:10:17",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "scorer": "#17 - Maxim  Rinaldi",
+      "assist1": "#16 - Ralph  Rinaldi",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:04:43",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "scorer": "#22 - Brian  Keith",
+      "assist1": "#17 - Maxim  Rinaldi",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:14:30",
+      "team": {
+        "teamId": "2089",
+        "name": "Dragons"
+      },
+      "scorer": "#43 - Braeden  Siminow",
+      "assist1": "#9 - Keegan  Heim",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:12:01",
+      "team": {
+        "teamId": "2089",
+        "name": "Dragons"
+      },
+      "player": "#7 - Connor  Anderson",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:00:11",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "player": "#3 - Bobby  Woods-Corwin",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:05:09",
+      "team": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "player": "#3 - Bobby  Woods-Corwin",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:12:46",
+      "team": {
+        "teamId": "2089",
+        "name": "Dragons"
+      },
+      "player": "#7 - Connor  Anderson",
+      "pim": 2,
+      "offense": "hold",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-02T06:00:34.779Z"
+}
