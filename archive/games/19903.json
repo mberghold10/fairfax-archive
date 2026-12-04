@@ -1,0 +1,128 @@
+{
+  "gameId": "19903",
+  "date": "2026-11-29",
+  "divId": 346,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2141",
+    "name": "Thunder"
+  },
+  "away": {
+    "teamId": "2142",
+    "name": "Hershey Beers"
+  },
+  "scoring": {
+    "home": {
+      "p1": 3,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 4
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 2
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:00:43",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#77 - Steven  Baugh",
+      "assist1": "#29 - James  Kim",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:06:15",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#17 - Sean  Burke",
+      "assist1": "#71 - Matt  Robertson",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:17:30",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#17 - Sean  Burke",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:19:33",
+      "team": {
+        "teamId": "2142",
+        "name": "Hershey Beers"
+      },
+      "scorer": "#44 - Venka  Ashtakala",
+      "assist1": "#18 - Sam  Bressi",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:03:40",
+      "team": {
+        "teamId": "2142",
+        "name": "Hershey Beers"
+      },
+      "scorer": "#18 - Sam  Bressi",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:12:43",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#77 - Steven  Baugh",
+      "assist1": "#29 - James  Kim",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:01:00",
+      "team": {
+        "teamId": "2142",
+        "name": "Hershey Beers"
+      },
+      "player": "# -",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "1",
+      "time": "00:12:39",
+      "team": {
+        "teamId": "2142",
+        "name": "Hershey Beers"
+      },
+      "player": "#45 - Amanda  Strickland",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-04T06:07:18.381Z"
+}
