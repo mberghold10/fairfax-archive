@@ -1,0 +1,230 @@
+{
+  "gameId": "19876",
+  "date": "2026-12-06",
+  "divId": 345,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2131",
+    "name": "Old Fashioneds"
+  },
+  "away": {
+    "teamId": "2133",
+    "name": "Ice Dogs"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 2,
+      "ot": 0,
+      "final": 4
+    },
+    "away": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 2,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:11:52",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "scorer": "#7 - Steve  Tambuo",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:06:00",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#96 - Billy  Tauzin",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:09:13",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#0 - Howard  Ludwig",
+      "assist1": "#5 - Stan  Dorrer",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:00:08",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "scorer": "#7 - Steve  Tambuo",
+      "assist1": "#47 - David  Hitchcock",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:11",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#6 - Andy  Lindsey",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:08:05",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#83 - Michael  Milazzo",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:10:52",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "scorer": "#78 - Bill  Ezekiel",
+      "assist1": "#8 - Reid  Maki",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:06:29",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "# -",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:01:17",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "#0 - Howard  Ludwig",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:09:01",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "#81 - David  Culverhouse",
+      "pim": 2,
+      "offense": "g int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:10:20",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "player": "#7 - Steve  Tambuo",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:00:47",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "player": "#11 - Matt  Velin",
+      "pim": 2,
+      "offense": "cross check",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:06:56",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "#0 - Howard  Ludwig",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:07:27",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "player": "#47 - David  Hitchcock",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:09:22",
+      "team": {
+        "teamId": "2133",
+        "name": "Ice Dogs"
+      },
+      "player": "#77 - Jeff  Wilken",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:11:04",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "#8 - Tim  Lo",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-09T06:07:11.387Z"
+}

@@ -1,0 +1,106 @@
+{
+  "gameId": "19906",
+  "date": "2026-12-06",
+  "divId": 346,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2138",
+    "name": "Roughnecks"
+  },
+  "away": {
+    "teamId": "2139",
+    "name": "Pumpkins"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 1
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:04:35",
+      "team": {
+        "teamId": "2139",
+        "name": "Pumpkins"
+      },
+      "scorer": "#11 - Nikolay  Ataev",
+      "assist1": "#77 - Enrique  Bouchot",
+      "assist2": "#30 - Jaden  Hartman"
+    },
+    {
+      "period": "2",
+      "time": "00:06:29",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "scorer": "#21 - Max  Levowitz",
+      "assist1": "#8 - Jamie  Lanchoros",
+      "assist2": "#34 - Dawn  Rau"
+    },
+    {
+      "period": "2",
+      "time": "00:11:27",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "scorer": "#7 - Jake  Goodwin",
+      "assist1": "#8 - Jamie  Lanchoros",
+      "assist2": "#21 - Max  Levowitz"
+    },
+    {
+      "period": "3",
+      "time": "00:11:40",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "scorer": "#3 - Grant  Hubble",
+      "assist1": "#95 - Ethan  Fabros",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "3",
+      "time": "00:03:33",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "player": "#21 - Max  Levowitz",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:06:01",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "player": "#95 - Ethan  Fabros",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-09T06:07:23.090Z"
+}

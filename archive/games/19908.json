@@ -1,0 +1,178 @@
+{
+  "gameId": "19908",
+  "date": "2026-12-06",
+  "divId": 346,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2143",
+    "name": "Blue Dogs"
+  },
+  "away": {
+    "teamId": "2141",
+    "name": "Thunder"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 3,
+      "p2": 0,
+      "p3": 0,
+      "ot": 1,
+      "final": 4
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:00:20",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#40 - Brandon  Sweezea",
+      "assist1": "#11 - Mark  Boyd",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:05:02",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "scorer": "#22 - Amir  Tahami",
+      "assist1": "#20 - Steve  Ahart",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:06:34",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#40 - Brandon  Sweezea",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:15:32",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "scorer": "#37 - David  McAndrews",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:19:20",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#40 - Brandon  Sweezea",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:00:09",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "scorer": "#4 - Jeff  Goldberg",
+      "assist1": "#37 - David  McAndrews",
+      "assist2": null
+    },
+    {
+      "period": "4",
+      "time": "00:03:13",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#17 - Sean  Burke",
+      "assist1": "#11 - Mark  Boyd",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:06:35",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "player": "#4 - Jeff  Goldberg",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:01:33",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "player": "#19 - Dimitriy  Galyutin",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:06:42",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "player": "#40 - Brandon  Sweezea",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:08:09",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "player": "#52 - Jacob  Hockett",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:12:11",
+      "team": {
+        "teamId": "2143",
+        "name": "Blue Dogs"
+      },
+      "player": "#100 - Goalie  Substitute",
+      "pim": 2,
+      "offense": "too many",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-09T06:07:23.736Z"
+}

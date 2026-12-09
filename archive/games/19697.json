@@ -1,0 +1,152 @@
+{
+  "gameId": "19697",
+  "date": "2026-12-07",
+  "divId": 340,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2101",
+    "name": "Rink Rats"
+  },
+  "away": {
+    "teamId": "2099",
+    "name": "Windbreakers"
+  },
+  "scoring": {
+    "home": {
+      "p1": 3,
+      "p2": 1,
+      "p3": 2,
+      "ot": 0,
+      "final": 6
+    },
+    "away": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 1
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:01:23",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#92 - Ryan  VanDenheuval",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:01:56",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#8 - Joey  McDonald",
+      "assist1": "#37 - TJ  Wolf",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:02:25",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#25 - Dave  Brown",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:05:33",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#92 - Ryan  VanDenheuval",
+      "assist1": "#8 - Joey  McDonald",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:50",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "scorer": "#62 - Jim  Jewell",
+      "assist1": "#38 - Josh  Savani",
+      "assist2": "#33 - Juliana  Brotzman"
+    },
+    {
+      "period": "3",
+      "time": "00:08:05",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#41 - Silas  Bruccoleri",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:14:15",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "scorer": "#41 - Silas  Bruccoleri",
+      "assist1": "#79 - Igor  Helman",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:11:44",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "player": "#37 - TJ  Wolf",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:07:03",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "player": "#25 - Dave  Brown",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:05:13",
+      "team": {
+        "teamId": "2101",
+        "name": "Rink Rats"
+      },
+      "player": "#25 - Dave  Brown",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-09T06:06:19.406Z"
+}
