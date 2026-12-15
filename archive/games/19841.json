@@ -1,0 +1,165 @@
+{
+  "gameId": "19841",
+  "date": "2026-12-10",
+  "divId": 344,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2123",
+    "name": "Maple Leafs"
+  },
+  "away": {
+    "teamId": "2124",
+    "name": "Flying Circus"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 3,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 2,
+      "ot": 0,
+      "final": 4
+    }
+  },
+  "goals": [
+    {
+      "period": "2",
+      "time": "00:00:30",
+      "team": {
+        "teamId": "2124",
+        "name": "Flying Circus"
+      },
+      "scorer": "#13 - Chris  Fothergill",
+      "assist1": "#33 - Brian  Dix",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:12:47",
+      "team": {
+        "teamId": "2124",
+        "name": "Flying Circus"
+      },
+      "scorer": "#43 - David  Inkellis",
+      "assist1": "#33 - Brian  Dix",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:00:55",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "scorer": "#8 - Elliott  Yang",
+      "assist1": "#46 - Bill  Ludke",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:01:20",
+      "team": {
+        "teamId": "2124",
+        "name": "Flying Circus"
+      },
+      "scorer": "#7 - Brendan  Ford",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:02:59",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "scorer": "#26 - Patrick  Love",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:08:00",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "scorer": "#26 - Patrick  Love",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:09:54",
+      "team": {
+        "teamId": "2124",
+        "name": "Flying Circus"
+      },
+      "scorer": "#66 - Chris  Yoko",
+      "assist1": null,
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "2",
+      "time": "00:11:39",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "player": "#8 - Elliott  Yang",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:01:35",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "player": "#26 - Patrick  Love",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:08:43",
+      "team": {
+        "teamId": "2124",
+        "name": "Flying Circus"
+      },
+      "player": "#57 - Chris  McNabney",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:14:51",
+      "team": {
+        "teamId": "2123",
+        "name": "Maple Leafs"
+      },
+      "player": "#47 - Jeff  Urlwin",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-15T06:07:44.034Z"
+}

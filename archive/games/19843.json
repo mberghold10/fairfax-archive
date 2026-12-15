@@ -1,0 +1,274 @@
+{
+  "gameId": "19843",
+  "date": "2026-12-13",
+  "divId": 344,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2128",
+    "name": "Black Sheep"
+  },
+  "away": {
+    "teamId": "2126",
+    "name": "Team USA"
+  },
+  "scoring": {
+    "home": {
+      "p1": 3,
+      "p2": 2,
+      "p3": 1,
+      "ot": 0,
+      "final": 6
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 3,
+      "ot": 0,
+      "final": 5
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:01:53",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#16 - Dan  Rebmann",
+      "assist1": "#13 - Sean  McGarry",
+      "assist2": "#77 - Erik  Bergman"
+    },
+    {
+      "period": "1",
+      "time": "00:03:14",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#11 - Tom  Fergus",
+      "assist1": "#44 - Matt  Smith",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:04:47",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "scorer": "#18 - Pete  Poczatek",
+      "assist1": "#5 - Oleg  Kolodin",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:05:44",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#27 - Rob  Helfant",
+      "assist1": "#63 - Sean  Piccirilli",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:03:33",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "scorer": "#77 - Dan  Miller",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:05:40",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#24 - Mike  Sheridan",
+      "assist1": "#11 - Tom  Fergus",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:06:21",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#77 - Erik  Bergman",
+      "assist1": "#4 - Jason  Brue",
+      "assist2": "#24 - Mike  Sheridan"
+    },
+    {
+      "period": "3",
+      "time": "00:00:01",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "scorer": "#27 - Jesse  Brand",
+      "assist1": "#10 - Mike  Brahmey",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:04:27",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#11 - Tom  Fergus",
+      "assist1": "#24 - Mike  Sheridan",
+      "assist2": "#4 - Jason  Brue"
+    },
+    {
+      "period": "3",
+      "time": "00:08:34",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "scorer": "#27 - Jesse  Brand",
+      "assist1": "#18 - Pete  Poczatek",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:09:20",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "scorer": "#34 - Jim  Morgan",
+      "assist1": "#10 - Mike  Brahmey",
+      "assist2": "#25 - Stan  Torgovitsky"
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:08:21",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "player": "#18 - Pete  Poczatek",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "1",
+      "time": "00:08:22",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "player": "#18 - Pete  Poczatek",
+      "pim": 2,
+      "offense": "unsport",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:00:08",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "player": "#99 - Jon  Davoren",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:05:37",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#20 - Noah  Rozman",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:11:26",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#13 - Sean  McGarry",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:02:15",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "player": "#99 - Jon  Davoren",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:07:20",
+      "team": {
+        "teamId": "2126",
+        "name": "Team USA"
+      },
+      "player": "#10 - Mike  Brahmey",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:10:08",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#26 - Garrett  Burns",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:11:13",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#20 - Noah  Rozman",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-15T06:07:44.855Z"
+}

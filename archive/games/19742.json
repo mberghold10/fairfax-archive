@@ -1,0 +1,163 @@
+{
+  "gameId": "19742",
+  "date": "2026-12-12",
+  "divId": 341,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2104",
+    "name": "Cretaceous Puck"
+  },
+  "away": {
+    "teamId": "2109",
+    "name": "Wolves"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 4,
+      "ot": 0,
+      "final": 6
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 2
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:05:16",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "scorer": "#95 - Zach  Starego",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:13:19",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#16 - Cullen  Finley",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:08:50",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "scorer": "#95 - Zach  Starego",
+      "assist1": "#43 - Dan  Miller",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:10:28",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#0 - Nathan  Jones",
+      "assist1": "#4 - Rob  Ryan",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:00:08",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#4 - Rob  Ryan",
+      "assist1": "#19 - Joe  Housley",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:04:37",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#900 - Jeremy  Chin",
+      "assist1": "#0 - Nathan  Jones",
+      "assist2": "#16 - Cullen  Finley"
+    },
+    {
+      "period": "3",
+      "time": "00:07:12",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#11 - Brian  Deska",
+      "assist1": "#0 - Nathan  Jones",
+      "assist2": "#900 - Jeremy  Chin"
+    },
+    {
+      "period": "3",
+      "time": "00:07:18",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#220 - Terry  Saad",
+      "assist1": "#0 - Nathan  Jones",
+      "assist2": "#900 - Jeremy  Chin"
+    }
+  ],
+  "penalties": [
+    {
+      "period": "2",
+      "time": "00:02:20",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "player": "# -",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:02:20",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "player": "#94 - Mike  Starego",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:05:38",
+      "team": {
+        "teamId": "2109",
+        "name": "Wolves"
+      },
+      "player": "#94 - Mike  Starego",
+      "pim": 2,
+      "offense": "hold",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-15T06:07:06.681Z"
+}
