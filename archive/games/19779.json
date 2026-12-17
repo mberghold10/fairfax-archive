@@ -1,0 +1,143 @@
+{
+  "gameId": "19779",
+  "date": "2026-12-14",
+  "divId": 342,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2111",
+    "name": "Junkyard Dogs"
+  },
+  "away": {
+    "teamId": "2116",
+    "name": "Lightning"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 1
+    },
+    "away": {
+      "p1": 1,
+      "p2": 2,
+      "p3": 1,
+      "ot": 0,
+      "final": 4
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:10:47",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#36 - Mo  Efimba",
+      "assist1": "#40 - Brandon  Sweezea",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:00:10",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#96 - Ben  Ofano",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:09:26",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#96 - Ben  Ofano",
+      "assist1": "#17 - Sean  Burke",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:04:14",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "scorer": "#77 - Steven  Baugh",
+      "assist1": "#40 - Brandon  Sweezea",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:14:42",
+      "team": {
+        "teamId": "2111",
+        "name": "Junkyard Dogs"
+      },
+      "scorer": "#28 - Alex  Rudolph",
+      "assist1": "#7 - Rashi  Narayan",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:02:40",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#77 - Steven  Baugh",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "1",
+      "time": "00:06:22",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#36 - Mo  Efimba",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:08:42",
+      "team": {
+        "teamId": "2116",
+        "name": "Lightning"
+      },
+      "player": "#40 - Brandon  Sweezea",
+      "pim": 2,
+      "offense": "high stick",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:10:55",
+      "team": {
+        "teamId": "2111",
+        "name": "Junkyard Dogs"
+      },
+      "player": "#47 - David  Hitchcock",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-17T06:07:01.371Z"
+}
