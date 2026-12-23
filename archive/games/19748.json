@@ -1,0 +1,150 @@
+{
+  "gameId": "19748",
+  "date": "2026-12-21",
+  "divId": 341,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2110",
+    "name": "Busch League"
+  },
+  "away": {
+    "teamId": "2104",
+    "name": "Cretaceous Puck"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 3
+    },
+    "away": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 3,
+      "ot": 0,
+      "final": 5
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:03:34",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#85 - Eric  Wu",
+      "assist1": "#34 - William  Happ",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:11:16",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#34 - William  Happ",
+      "assist1": "#88 - Afshawn  Towfighi",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:06:56",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#8 - Brian  Wicek",
+      "assist1": "#23 - Sal  St Thomas",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:13:27",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#23 - Sal  St Thomas",
+      "assist1": "#88 - Maddy  Padgett",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:14:18",
+      "team": {
+        "teamId": "2110",
+        "name": "Busch League"
+      },
+      "scorer": "#85 - Eric  Wu",
+      "assist1": "#83 - Mike  Milazzo",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:05:36",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#4 - Rob  Ryan",
+      "assist1": "#23 - Sal  St Thomas",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:08:46",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#8 - Brian  Wicek",
+      "assist1": "#14 - Lee  Molina",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:10:10",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "scorer": "#23 - Sal  St Thomas",
+      "assist1": "#8 - Brian  Wicek",
+      "assist2": "#43 - Alex  Langsam"
+    }
+  ],
+  "penalties": [
+    {
+      "period": "2",
+      "time": "00:06:42",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "player": "#43 - Alex  Langsam",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:29",
+      "team": {
+        "teamId": "2104",
+        "name": "Cretaceous Puck"
+      },
+      "player": "#8 - Brian  Wicek",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-23T06:07:49.864Z"
+}

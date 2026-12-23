@@ -103,14 +103,14 @@
       "date": "2026-12-15",
       "time": "11:15 PM",
       "home": {
-        "teamId": "2094",
-        "name": "Pharaohs"
-      },
-      "away": {
         "teamId": "2092",
         "name": "DPunishers"
       },
-      "gameId": null,
+      "away": {
+        "teamId": "2094",
+        "name": "Pharaohs"
+      },
+      "gameId": "19667",
       "mode": "regular",
       "divId": 339,
       "seasonName": "Winter 2026"
@@ -119,14 +119,14 @@
       "date": "2026-12-19",
       "time": "10:40 PM",
       "home": {
-        "teamId": "2090",
-        "name": "Chiefs"
-      },
-      "away": {
         "teamId": "2091",
         "name": "Jacks GreyBeards"
       },
-      "gameId": null,
+      "away": {
+        "teamId": "2090",
+        "name": "Chiefs"
+      },
+      "gameId": "19668",
       "mode": "regular",
       "divId": 339,
       "seasonName": "Winter 2026"
@@ -135,14 +135,14 @@
       "date": "2026-12-22",
       "time": "10:40 PM",
       "home": {
-        "teamId": "2093",
-        "name": "Mad Dogs"
-      },
-      "away": {
         "teamId": "2089",
         "name": "Dragons"
       },
-      "gameId": null,
+      "away": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "gameId": "19669",
       "mode": "regular",
       "divId": 339,
       "seasonName": "Winter 2026"
@@ -205,22 +205,6 @@
       "away": {
         "teamId": "2092",
         "name": "DPunishers"
-      },
-      "gameId": null,
-      "mode": "regular",
-      "divId": 339,
-      "seasonName": "Winter 2026"
-    },
-    {
-      "date": "2027-01-12",
-      "time": "11:15 PM",
-      "home": {
-        "teamId": "2091",
-        "name": "Jacks GreyBeards"
-      },
-      "away": {
-        "teamId": "2093",
-        "name": "Mad Dogs"
       },
       "gameId": null,
       "mode": "regular",
@@ -452,6 +436,22 @@
       "seasonName": "Winter 2026"
     },
     {
+      "date": "2027-03-02",
+      "time": "11:15 PM",
+      "home": {
+        "teamId": "2091",
+        "name": "Jacks GreyBeards"
+      },
+      "away": {
+        "teamId": "2093",
+        "name": "Mad Dogs"
+      },
+      "gameId": null,
+      "mode": "regular",
+      "divId": 339,
+      "seasonName": "Winter 2026"
+    },
+    {
       "date": "2027-03-06",
       "time": "5:20 PM",
       "home": {
@@ -484,5 +484,5 @@
       "seasonName": "Winter 2026"
     }
   ],
-  "_updated": "2026-12-09T06:06:06.052Z"
+  "_updated": "2026-12-23T06:07:16.627Z"
 }

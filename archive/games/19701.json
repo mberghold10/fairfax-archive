@@ -1,0 +1,202 @@
+{
+  "gameId": "19701",
+  "date": "2026-12-20",
+  "divId": 340,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2098",
+    "name": "Red Dragons"
+  },
+  "away": {
+    "teamId": "2099",
+    "name": "Windbreakers"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 4,
+      "ot": 0,
+      "final": 5
+    },
+    "away": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 1,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:00:03",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#66 - Gib  Little",
+      "assist1": "#20 - Charlie  Curia",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:04:53",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "scorer": "#9 - Rob  Kresch",
+      "assist1": "#17 - Danny  Allen",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:09:29",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "scorer": "#73 - Chris  Green",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:01:31",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#66 - Gib  Little",
+      "assist1": "#65 - Nada  Hoffman",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:02:38",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#7 - Connor  Anderson",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:19",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#80 - Ethan  Hoffman",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:09:06",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "scorer": "#12 - Scott  Borders",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:11:00",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "scorer": "#47 - Peter  Vesely",
+      "assist1": "#73 - Chris  Green",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:00:10",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "player": "#100 - Goalie  Substitute",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:02:07",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#7 - Connor  Anderson",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:02:15",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#47 - Raymond  Jakubowski",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:07:46",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#44 - Kevin  Feshezskins",
+      "pim": 10,
+      "offense": "misconduct",
+      "isMajor": true,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:08:52",
+      "team": {
+        "teamId": "2098",
+        "name": "Red Dragons"
+      },
+      "player": "#65 - Nada  Hoffman",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:13:58",
+      "team": {
+        "teamId": "2099",
+        "name": "Windbreakers"
+      },
+      "player": "#47 - Peter  Vesely",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-23T06:07:36.007Z"
+}

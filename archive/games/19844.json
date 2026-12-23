@@ -1,0 +1,130 @@
+{
+  "gameId": "19844",
+  "date": "2026-12-17",
+  "divId": 344,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2128",
+    "name": "Black Sheep"
+  },
+  "away": {
+    "teamId": "2129",
+    "name": "Penguins"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 2
+    },
+    "away": {
+      "p1": 0,
+      "p2": 1,
+      "p3": 2,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:07:30",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#42 - Jeff  Lovett",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:01:25",
+      "team": {
+        "teamId": "2129",
+        "name": "Penguins"
+      },
+      "scorer": "#68 - Jeff  Gilmore",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:03:53",
+      "team": {
+        "teamId": "2129",
+        "name": "Penguins"
+      },
+      "scorer": "#57 - Derek  Morrissette",
+      "assist1": "#26 - Bob  Banasik",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:07:06",
+      "team": {
+        "teamId": "2129",
+        "name": "Penguins"
+      },
+      "scorer": "#57 - Derek  Morrissette",
+      "assist1": "#26 - Bob  Banasik",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:11:26",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "scorer": "#48 - Bobby  Woods-Corwin",
+      "assist1": "#12 - Bryan  Booker",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:11:33",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#77 - Erik  Bergman",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:12:13",
+      "team": {
+        "teamId": "2129",
+        "name": "Penguins"
+      },
+      "player": "#40 - Misha  Serebrennikov",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:08:41",
+      "team": {
+        "teamId": "2128",
+        "name": "Black Sheep"
+      },
+      "player": "#13 - Sean  McGarry",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-23T06:08:37.289Z"
+}
