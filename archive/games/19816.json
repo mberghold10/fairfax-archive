@@ -1,0 +1,104 @@
+{
+  "gameId": "19816",
+  "date": "2026-12-23",
+  "divId": 343,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2122",
+    "name": "Bruins"
+  },
+  "away": {
+    "teamId": "2119",
+    "name": "Ducks"
+  },
+  "scoring": {
+    "home": {
+      "p1": 2,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 2
+    },
+    "away": {
+      "p1": 1,
+      "p2": 1,
+      "p3": 0,
+      "ot": 1,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:00:18",
+      "team": {
+        "teamId": "2122",
+        "name": "Bruins"
+      },
+      "scorer": "#69 - Aaron  Domnitch",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:05:18",
+      "team": {
+        "teamId": "2119",
+        "name": "Ducks"
+      },
+      "scorer": "#17 - Andrew  Golomb",
+      "assist1": "#3 - Oleg  Kolodin",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:14:32",
+      "team": {
+        "teamId": "2122",
+        "name": "Bruins"
+      },
+      "scorer": "#69 - Aaron  Domnitch",
+      "assist1": "#10 - Justin  Arbes",
+      "assist2": "#11 - Brian  Maloney"
+    },
+    {
+      "period": "2",
+      "time": "00:09:59",
+      "team": {
+        "teamId": "2119",
+        "name": "Ducks"
+      },
+      "scorer": "#17 - Andrew  Golomb",
+      "assist1": "#9 - Sam  Ziesler",
+      "assist2": null
+    },
+    {
+      "period": "4",
+      "time": "00:04:17",
+      "team": {
+        "teamId": "2119",
+        "name": "Ducks"
+      },
+      "scorer": "#17 - Andrew  Golomb",
+      "assist1": "#25 - Max  Watstein",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:11:26",
+      "team": {
+        "teamId": "2119",
+        "name": "Ducks"
+      },
+      "player": "#100 - Goalie  Substitute",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-30T06:08:12.625Z"
+}

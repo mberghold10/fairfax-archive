@@ -1,0 +1,97 @@
+{
+  "gameId": "19914",
+  "date": "2026-12-26",
+  "divId": 346,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2144",
+    "name": "Red Wings"
+  },
+  "away": {
+    "teamId": "2138",
+    "name": "Roughnecks"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 1,
+      "p3": 1,
+      "ot": 0,
+      "final": 2
+    },
+    "away": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 0
+    }
+  },
+  "goals": [
+    {
+      "period": "2",
+      "time": "00:10:17",
+      "team": {
+        "teamId": "2144",
+        "name": "Red Wings"
+      },
+      "scorer": "#32 - James  Creel",
+      "assist1": "#28 - Chris  Pirisino",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:06:30",
+      "team": {
+        "teamId": "2144",
+        "name": "Red Wings"
+      },
+      "scorer": "#28 - Chris  Pirisino",
+      "assist1": "#25 - James  Chu",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:05:00",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "player": "#42 - Steve  Codyar",
+      "pim": 2,
+      "offense": "rough",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:01:04",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "player": "#15 - Paul  Eckerman",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:07:17",
+      "team": {
+        "teamId": "2138",
+        "name": "Roughnecks"
+      },
+      "player": "#42 - Steve  Codyar",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-30T06:09:06.018Z"
+}

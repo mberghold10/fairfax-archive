@@ -1,0 +1,86 @@
+{
+  "gameId": "19915",
+  "date": "2026-12-27",
+  "divId": 346,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2137",
+    "name": "PlunderPuck"
+  },
+  "away": {
+    "teamId": "2141",
+    "name": "Thunder"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 0
+    },
+    "away": {
+      "p1": 0,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 1
+    }
+  },
+  "goals": [
+    {
+      "period": "3",
+      "time": "00:10:13",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "scorer": "#71 - Matt  Robertson",
+      "assist1": "#29 - James  Kim",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "3",
+      "time": "00:01:47",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "player": "#47 - Dave  LeKuch",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:03:39",
+      "team": {
+        "teamId": "2137",
+        "name": "PlunderPuck"
+      },
+      "player": "#81 - Adam  Nave",
+      "pim": 2,
+      "offense": "slash",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "3",
+      "time": "00:04:20",
+      "team": {
+        "teamId": "2141",
+        "name": "Thunder"
+      },
+      "player": "#11 - Mark  Boyd",
+      "pim": 2,
+      "offense": "check",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-30T06:09:06.234Z"
+}

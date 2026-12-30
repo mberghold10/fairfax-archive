@@ -1,0 +1,161 @@
+{
+  "gameId": "19882",
+  "date": "2026-12-29",
+  "divId": 345,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2131",
+    "name": "Old Fashioneds"
+  },
+  "away": {
+    "teamId": "2135",
+    "name": "Hurricanes"
+  },
+  "scoring": {
+    "home": {
+      "p1": 0,
+      "p2": 2,
+      "p3": 4,
+      "ot": 0,
+      "final": 6
+    },
+    "away": {
+      "p1": 2,
+      "p2": 1,
+      "p3": 0,
+      "ot": 0,
+      "final": 3
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:10:30",
+      "team": {
+        "teamId": "2135",
+        "name": "Hurricanes"
+      },
+      "scorer": "#41 - David  Armstrong",
+      "assist1": "#12 - Adam  Olsen",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:13:22",
+      "team": {
+        "teamId": "2135",
+        "name": "Hurricanes"
+      },
+      "scorer": "#12 - Adam  Olsen",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:02:04",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#13 - Duane  Stefaniak",
+      "assist1": "#0 - Howard  Ludwig",
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:12:11",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#38 - Josh  Savani",
+      "assist1": null,
+      "assist2": null
+    },
+    {
+      "period": "2",
+      "time": "00:14:08",
+      "team": {
+        "teamId": "2135",
+        "name": "Hurricanes"
+      },
+      "scorer": "#12 - Adam  Olsen",
+      "assist1": "#1 - Chris  Beach",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:04:11",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#67 - Victor  Mroczka",
+      "assist1": "#83 - Michael  Milazzo",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:08:48",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#77 - Enrique  Bouchot",
+      "assist1": "#8 - Tim  Lo",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:09:45",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#13 - Duane  Stefaniak",
+      "assist1": "#8 - Tim  Lo",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:10:56",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "scorer": "#6 - Andy  Lindsey",
+      "assist1": "#88 - Afshawn  Towfighi",
+      "assist2": "#67 - Victor  Mroczka"
+    }
+  ],
+  "penalties": [
+    {
+      "period": "1",
+      "time": "00:00:07",
+      "team": {
+        "teamId": "2131",
+        "name": "Old Fashioneds"
+      },
+      "player": "#77 - Enrique  Bouchot",
+      "pim": 2,
+      "offense": "int",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "1",
+      "time": "00:06:12",
+      "team": {
+        "teamId": "2135",
+        "name": "Hurricanes"
+      },
+      "player": "#1 - Chris  Beach",
+      "pim": 2,
+      "offense": "trip",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-30T06:08:48.717Z"
+}

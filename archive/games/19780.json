@@ -1,0 +1,95 @@
+{
+  "gameId": "19780",
+  "date": "2026-12-26",
+  "divId": 342,
+  "seasonName": "Winter 2026",
+  "mode": "regular",
+  "home": {
+    "teamId": "2115",
+    "name": "Alers"
+  },
+  "away": {
+    "teamId": "2112",
+    "name": "Megalosaurus"
+  },
+  "scoring": {
+    "home": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 1,
+      "ot": 0,
+      "final": 2
+    },
+    "away": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "ot": 0,
+      "final": 1
+    }
+  },
+  "goals": [
+    {
+      "period": "1",
+      "time": "00:09:32",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "scorer": "#88 - Jason  Searight",
+      "assist1": "#16 - Bailey  Robertory",
+      "assist2": null
+    },
+    {
+      "period": "1",
+      "time": "00:14:24",
+      "team": {
+        "teamId": "2115",
+        "name": "Alers"
+      },
+      "scorer": "#13 - Duane  Stefaniak",
+      "assist1": "#23 - Justin  Jerardo",
+      "assist2": null
+    },
+    {
+      "period": "3",
+      "time": "00:11:07",
+      "team": {
+        "teamId": "2115",
+        "name": "Alers"
+      },
+      "scorer": "#23 - Justin  Jerardo",
+      "assist1": "#21 - Larry  Silver",
+      "assist2": null
+    }
+  ],
+  "penalties": [
+    {
+      "period": "2",
+      "time": "00:03:20",
+      "team": {
+        "teamId": "2112",
+        "name": "Megalosaurus"
+      },
+      "player": "#8 - Brian  Wicek",
+      "pim": 2,
+      "offense": "hook",
+      "isMajor": false,
+      "isMatch": false
+    },
+    {
+      "period": "2",
+      "time": "00:06:37",
+      "team": {
+        "teamId": "2115",
+        "name": "Alers"
+      },
+      "player": "#13 - Duane  Stefaniak",
+      "pim": 2,
+      "offense": "unsport",
+      "isMajor": false,
+      "isMatch": false
+    }
+  ],
+  "_updated": "2026-12-30T06:08:01.534Z"
+}
